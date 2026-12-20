@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuus · hacia adentro (opción)</title>
+<link rel="stylesheet" href="css/landing.css">
+<style>
+.tun{position:relative;height:1180vh}
+.tun .pin{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden}
+.sce{position:absolute;inset:0;visibility:hidden;background:var(--bg);color:var(--fg);will-change:transform}
+.sce>video,.sce>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sce.shade:after{content:"";position:absolute;inset:0;background:rgba(20,24,10,.2)}
+.sce .tx{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding:15vh var(--pad) 0;gap:2vh;will-change:transform,opacity}
+.sce .tx h2{font:300 clamp(1.9rem,4vw,4rem)/1.08 var(--serif);letter-spacing:-.015em;max-width:17em;text-wrap:balance}
+.sce .tx .n{font:300 clamp(5rem,13vw,11rem)/.9 var(--serif);letter-spacing:-.04em}
+.sce .tx .s{font:300 clamp(1.3rem,2.2vw,2.1rem)/1.25 var(--serif);max-width:17em;text-wrap:balance}
+.sce.end .tx{justify-content:center;padding-top:0;gap:3.5vh}
+.sce.end .fig{height:min(38vh,380px);aspect-ratio:1600/1948}
+.sce.end .go{pointer-events:auto;border:1px solid currentColor;border-radius:99px;padding:12px 26px;font:500 .74rem var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.zhd{position:fixed;inset:0 0 auto 0;z-index:80;display:flex;align-items:center;justify-content:space-between;padding:22px var(--pad);color:var(--brown);transition:color .5s}
+.zhd .logo{display:block;height:20px;aspect-ratio:2852/576;background:currentColor;-webkit-mask:url(img/logo.png) center/contain no-repeat;mask:url(img/logo.png) center/contain no-repeat}
+.zhd .back{font:500 .72rem var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.cue{position:absolute;left:50%;bottom:4vh;translate:-50% 0;z-index:30;pointer-events:none;mix-blend-mode:difference;color:#fff;opacity:.7}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<header class="zhd" id="zhd"><i class="logo" aria-label="Nuus"></i><a class="back" href="index.html">Ver la versión actual</a></header>
+
+<section class="tun" id="tun">
+  <div class="pin" id="pin">
+    <div class="sce" style="--bg:#FCFBF5;--fg:#371718" data-hd="#371718">
+      <div class="tx"><h2>¿Te cuesta comunicar cómo te sientes?</h2></div>
+    </div>
+    <div class="sce shade" style="--bg:#6b5440;--fg:#fff" data-hd="#fff" data-fig="c2">
+      <video src="video/calm.mp4?v=3" muted loop playsinline preload="auto"></video>
+      <div class="tx"><h2>A veces lo sabemos.<br>Pero no sabemos cómo decirlo.</h2></div>
+    </div>
+    <div class="sce" style="--bg:#2E0606;--fg:#FCFBF5" data-hd="#FCFBF5" data-fig="c6">
+      <div class="tx"><span class="n">47 %</span><p class="s">tiene dificultades para mostrarse vulnerable.</p></div>
+    </div>
+    <div class="sce" style="--bg:#F4D1DA;--fg:#2E0606" data-hd="#2E0606" data-fig="cole">
+      <div class="tx"><span class="n">45 %</span><p class="s">siente vergüenza a la hora de hablar de sus sentimientos.</p></div>
+    </div>
+    <div class="sce" style="--bg:#F5EF9C;--fg:#2E0606" data-hd="#2E0606" data-fig="c3">
+      <div class="tx"><span class="n">43 %</span><p class="s">no habla nunca con sus amigos de sentimientos negativos.</p></div>
+    </div>
+    <div class="sce" style="--bg:#705D3C;--fg:#FCFBF5" data-hd="#FCFBF5" data-fig="c1">
+      <div class="tx"><h2>Pero, ¿qué pasa con todo aquello que no decimos?</h2></div>
+    </div>
+    <div class="sce" style="--bg:#6F4749;--fg:#FCFBF5" data-hd="#FCFBF5" data-fig="cole">
+      <div class="tx"><h2>La carga emocional puede ser acumulativa, variable, subjetiva e invisible.</h2></div>
+    </div>
+    <div class="sce end shade" style="--bg:#98AA8B;--fg:#FCFBF5" data-hd="#FCFBF5" data-fig="c6">
+      <img class="bg" src="img/photo/aura1.jpg" alt="">
+      <div class="tx"><i class="fig" style="--c:#FCFBF5;--m:url(../img/fig/hug.png)"></i><h2>¿Y si pudieras cambiarlo?</h2><a class="go" href="index.html#objeto">Descubrir Nuus</a></div>
+    </div>
+    <p class="cue br">Sigue bajando</p>
+  </div>
+</section>
+
+<script src="vendor/lenis.min.js"></script>
+<script src="js/zoom.js"></script>
+</body>
+</html>
